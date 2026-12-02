@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кондитерская «Шесть двадцать»: авторские торты, десерты и свежая выпечка.">
+  <meta name="theme-color" content="#f3eee5"><title>Шесть двадцать — кондитерская студия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top" class="home-page">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header editorial-header"><nav class="site-nav" aria-label="Основная навигация">
+    <a class="brand" href="index.html"><span>Шесть двадцать</span><small>кондитерская студия</small></a>
+    <ul class="site-menu" data-menu hidden><li><a href="catalog.html">Коллекция</a></li><li><a href="about.html">О студии</a></li><li><a href="order.html">На заказ</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    <div class="nav-actions"><p class="header-note">Сладкие моменты<br>больших историй</p><a class="cart-link" href="cart.html" aria-label="Корзина"><span>Корзина</span> (<strong data-cart-count>0</strong>)</a><button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Открыть меню">Меню</button></div>
+  </nav></header>
+
+  <main id="main">
+    <section class="layer-hero" aria-labelledby="hero-title">
+      <div class="layer-hero__word" aria-hidden="true">ШЕСТЬ</div>
+      <picture class="layer-hero__image"><source media="(min-width: 900px)" srcset="images/hero-olive-cake-1600.jpg"><img src="images/hero-olive-cake-960.jpg" width="1600" height="1067" alt="Фисташковый торт с малиной и шоколадными лепестками"></picture>
+      <div class="layer-hero__copy"><h1 id="hero-title">Десерты, которые превращают моменты в искусство</h1><p>Натуральные ингредиенты<br>Авторские рецепты<br>Эстетика в каждой детали</p><div class="layer-hero__actions"><a class="button" href="order.html">Заказать торт</a><a class="text-link" href="catalog.html">Смотреть коллекцию</a></div></div>
+      <p class="layer-hero__signature">Больше,<br>чем десерты</p>
+    </section>
+
+    <section class="layer-about" aria-labelledby="about-title">
+      <div class="layer-about__copy" data-reveal><p class="section-label">О студии</p><h2 id="about-title">Вдохновлены<br>вкусом жизни</h2><p>«Шесть двадцать» — современная кондитерская студия, где искусство, натуральные ингредиенты и внимание к деталям создают десерты, которые остаются в памяти.</p><a class="text-link" href="about.html">Наша философия</a></div>
+      <div class="layer-about__visual" data-reveal><img src="images/hero-olive-cake-1600.jpg" width="1600" height="1067" loading="lazy" alt="Декор фисташкового торта крупным планом"><div class="layer-about__stamp"><span>Искусство<br>в каждом<br>слое</span><b>EST. 2026</b></div></div>
+    </section>
+
+    <section class="layer-collection" aria-labelledby="collection-title">
+      <div class="layer-section-head"><p class="section-label" id="collection-title">Фирменная коллекция</p><a class="text-link" href="catalog.html">Смотреть всю коллекцию</a></div>
+      <div class="layer-products">
+        <article data-reveal><a href="product.html?id=berry-layer-cake"><img src="images/hero-olive-cake-960.jpg" width="960" height="640" loading="lazy" alt="Фисташковый торт"></a><h2>Фисташковая симфония</h2><p>Фирменный торт</p><strong>6 900 ₽</strong></article>
+        <article data-reveal><a href="product.html?id=chocolate-eclair"><img src="images/eclair-960.jpg" width="960" height="960" loading="lazy" alt="Шоколадный десерт"></a><h2>Шоколадное облако</h2><p>Авторский десерт</p><strong>5 500 ₽</strong></article>
+        <article data-reveal><a href="product.html?id=raspberry-tart"><img src="images/tartlet-960.jpg" width="960" height="960" loading="lazy" alt="Малиновый десерт"></a><h2>Малиновый шёлк</h2><p>Нежная классика</p><strong>5 900 ₽</strong></article>
+      </div>
+    </section>
+
+    <section class="layer-season" aria-labelledby="season-title"><picture><source media="(min-width: 900px)" srcset="images/hero-pastry-1600.jpg"><img src="images/hero-pastry-960.jpg" width="1600" height="1067" loading="lazy" alt="Весенняя коллекция десертов в светлой кондитерской"></picture><div class="layer-season__copy" data-reveal><p class="section-label">Сезонная коллекция</p><h2 id="season-title">Весна<br>в каждом<br>вкусе</h2><p>Лёгкие, как первые тёплые дни. Новые десерты с сезонными ягодами и цветами.</p><a class="button button--outline" href="catalog.html">Открыть коллекцию</a></div></section>
+
+    <section class="layer-order" aria-labelledby="order-title">
+      <div class="layer-order__large"><img src="images/layer-cake-960.jpg" width="960" height="960" loading="lazy" alt="Праздничный торт на заказ"><p>Особенные события<br>заслуживают<br>особенных десертов</p></div>
+      <div class="layer-order__copy" data-reveal><p class="section-label">Торты на заказ</p><h2 id="order-title">Ваши истории<br>в наших десертах</h2><p>Свадьбы, дни рождения, камерные праздники и корпоративные события. Создаём уникальные торты, которые отражают вашу историю.</p><a class="button" href="order.html">Обсудить заказ</a></div>
+      <div class="layer-order__small"><img src="images/tartlet-960.jpg" width="960" height="960" loading="lazy" alt="Детали индивидуального декора"><p>Индивидуальный дизайн<br>Премиальный вкус<br>Без компромиссов</p></div>
+    </section>
+
+    <section class="layer-stats" aria-label="Показатели кондитерской"><div><strong>500+</strong><span>счастливых<br>клиентов</span></div><div><strong>4.9</strong><span>средняя оценка<br>в отзывах</span></div><div><strong>100%</strong><span>натуральные<br>ингредиенты</span></div><p>Сделаем ваш<br>момент особенным</p><a href="order.html" aria-label="Перейти к заказу">→</a></section>
+  </main>
+
+  <footer class="editorial-footer"><a class="editorial-footer__brand" href="index.html">Шесть двадцать<small>кондитерская студия</small></a><nav aria-label="Навигация в подвале"><a href="catalog.html">Коллекция</a><a href="about.html">О студии</a><a href="order.html">На заказ</a><a href="contacts.html">Контакты</a></nav><p>Москва, улица Пекарская, 20 · +7 (495) 006-20-20</p><span>Вкус имеет значение</span></footer>
+  <button class="chat-toggle" type="button" data-chat-toggle aria-expanded="false">Чат</button>
+  <aside class="chat" data-chat hidden aria-label="Чат поддержки"><div class="chat__header"><h2>Поддержка</h2><button type="button" data-chat-close aria-label="Закрыть чат">×</button></div><div class="chat__log" data-chat-log aria-live="polite"><p class="chat__message">Здравствуйте! Поможем выбрать десерт или рассчитать торт.</p></div><form class="chat__form" data-chat-form><label class="visually-hidden" for="chat-message">Сообщение</label><input id="chat-message" type="text" placeholder="Ваш вопрос" autocomplete="off"><button class="button button--small" type="submit">Отправить</button></form></aside>
+  <button class="back-top" type="button" data-back-top aria-label="Вернуться наверх">↑</button>
+  <script src="js/data.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script>
+</body></html>
