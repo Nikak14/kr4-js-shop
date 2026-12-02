@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-02T21:26:23.982Z",
+  "passed": [
+    "Smart search by words, empty result, reset and sorting",
+    "Favorites persist through reload and can be removed in the filtered list",
+    "Cart quantities, total and reload persistence",
+    "Both promo codes calculate correctly; invalid code cannot replace active discount; remove promo",
+    "Native modal Escape/cancel/confirm; clearing cart disables checkout",
+    "Order validation, required consent, date range and successful demo form",
+    "Mobile menu opens and its links work",
+    "Malformed stored cart/favorites recover; no uncaught JavaScript errors"
+  ],
+  "scriptErrors": []
+}
